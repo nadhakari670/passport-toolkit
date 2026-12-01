@@ -3,7 +3,7 @@
 Web app (Vite + React) with:
 
 - **Passport photo maker (US 2×2 in)**: camera with an oval/chin/top-of-head frame, or upload; drag/pinch to fit the frame; optional white background (in-browser AI); exports a square JPEG (600–1200 px, tries to stay under 240 KB) and a 4×6 in print sheet with 6 photos; built-in guidelines.
-- **PDF tools**: merge PDFs, turn JPG/PNG/WEBP images and Word (.docx) files into PDF, reorder, combine in one file.
+- **PDF tools**: merge PDFs, turn JPG/PNG/WEBP images and Word (.docx) files into PDF, reorder, combine in one file. Password-protected PDFs (e.g. bank statements) can be unlocked with their password; a compatibility mode converts pages to images for unusual files; an optional "shrink to target size" lowers quality step by step until the file fits.
 
 Everything runs in the browser. Nothing is uploaded. The background-removal model (~40 MB) is downloaded once from the library's CDN the first time it is used.
 
